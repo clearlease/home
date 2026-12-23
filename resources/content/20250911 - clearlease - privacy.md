@@ -17,9 +17,9 @@ Die folgenden Abschnitte erklären jede Verarbeitung im Detail. Sie gelten für 
 
 Verantwortlich für die Datenverarbeitung ist
 
-clearlea.se Immobiliensoftware UG (haftungsbeschränkt)
+clearlea.se Immobiliensoftware GmbH
 
-c/o Hieronymus Deutsch, Elsenstraße 5, 12435 Berlin
+Leipziger Platz 16, c/o Design Offices, 10117 Berlin
 
 Vertreten durch den Geschäftsführer Hieronymus Deutsch
 
