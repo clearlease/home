@@ -1,10 +1,10 @@
 ## Angaben gemäß § 5 DDG
 
-[clearlea.se](http://clearlea.se) Immobiliensoftware UG (haftungsbeschränkt)
+[clearlea.se](http://clearlea.se) Immobiliensoftware GmbH
 
-Anschrift: c/o Hieronymus Deutsch, Elsenstraße 5, 12435 Berlin
+Anschrift: Leipziger Platz 16, c/o Design Offices, 10117 Berlin
 
-Vertreten durch: Hieronymus Deutsch
+Vertreten durch (Geschäftsführer): Hieronymus Deutsch
 
 Registereintrag: Amtsgericht Charlottenburg, HRB 256976 B
 

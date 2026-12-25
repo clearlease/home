@@ -17,9 +17,9 @@ The following sections explain each processing activity in detail. They apply to
 
 The controller responsible for data processing is
 
-clearlea.se Immobiliensoftware UG (haftungsbeschränkt)
+clearlea.se Immobiliensoftware GmbH
 
-c/o Hieronymus Deutsch, Elsenstraße 5, 12435 Berlin, Germany
+Leipziger Platz 16, c/o Design Offices, 10117 Berlin, Germany
 
 Represented by its managing director Hieronymus Deutsch
 
